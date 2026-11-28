@@ -1,0 +1,13 @@
+.venv/
+data/
+checkpoints/
+runs/
+__pycache__/
+*.pyc
+stage2_weight/weights/*.pt
+stage2_weight/weights/*.onnx
+stage3_edge/models/
+*.log
+/weights/
+stage2_weight/weights/*.joblib
+media/

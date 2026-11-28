@@ -1,0 +1,24 @@
+{
+  "fitted_on": "manual full-body masks of the 89 animals",
+  "px_per_cm_default": 26.402,
+  "px_per_cm_default_note": "median of the px/cm values published with the dataset; used only when no scale is given",
+  "models": {
+    "area": {
+      "features": "area",
+      "coef": [
+        -0.814113028013862,
+        1.598454941508809
+      ],
+      "smear": 1.0095882325776315
+    },
+    "length+area": {
+      "features": "length+area",
+      "coef": [
+        -2.6036692155692975,
+        1.4267373064874491,
+        0.9587803168522165
+      ],
+      "smear": 1.0089150459841696
+    }
+  }
+}

@@ -1,0 +1,9 @@
+id,group,n_proposals,best_proposal_iou
+DB1_s12,adult,2,0.000
+DB2_s25,adult,5,0.913
+DB2_s42,adult,4,0.919
+DB3_s27,adult,5,0.958
+DB3_s45,juvenile,4,0.921
+DB4_s15,juvenile,2,0.890
+DB5_s16,juvenile,4,0.843
+DB5_s3,juvenile,1,0.872

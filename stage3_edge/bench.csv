@@ -1,0 +1,25 @@
+rep,model,variant,weight_model,model_mb,median_ms,p95_ms,fps,peak_mem_mb,gpu_peak_mem_mb,mae_g_in_sample,n_images,mean_abs_diff_vs_pytorch_g,max_abs_diff_vs_pytorch_g
+1,yolo26n-seg,PyTorch GPU,svr_px,6.234,56.029,174.205,17.848,1462.777,69.694,1.359,89,0.000,0.000
+1,yolo26n-seg,ONNX Runtime CPU 1 thread,svr_px,10.515,195.837,294.799,5.106,287.016,,1.359,89,0.003,0.017
+1,yolo26n-seg,ONNX Runtime CPU 4 threads,svr_px,10.515,80.926,318.768,12.357,287.781,,1.359,89,0.003,0.017
+1,yolo26n-seg,OpenVINO CPU 4 threads,svr_px,10.515,67.479,386.882,14.819,273.027,,1.359,89,0.003,0.017
+1,yolo26n-seg,ONNX Runtime INT8 CPU 1 thread,svr_px,4.299,189.575,446.942,5.275,256.090,,1.697,89,0.563,15.426
+1,yolo26n-seg,ONNX Runtime INT8 CPU 4 threads,svr_px,4.299,88.571,251.161,11.290,257.160,,1.696,89,0.565,15.426
+1,yolo26s-seg,PyTorch GPU,svr_px,22.256,56.883,225.148,17.580,1525.965,125.246,1.357,89,0.000,0.000
+1,yolo26s-seg,ONNX Runtime CPU 1 thread,svr_px,39.799,609.037,637.795,1.642,393.184,,1.358,89,0.002,0.036
+1,yolo26s-seg,ONNX Runtime CPU 4 threads,svr_px,39.799,167.410,352.425,5.973,392.742,,1.358,89,0.002,0.036
+1,yolo26s-seg,OpenVINO CPU 4 threads,svr_px,39.799,125.315,193.536,7.980,340.422,,1.358,89,0.002,0.036
+1,yolo26s-seg,ONNX Runtime INT8 CPU 1 thread,svr_px,14.393,504.661,522.682,1.982,321.438,,1.576,89,0.436,3.852
+1,yolo26s-seg,ONNX Runtime INT8 CPU 4 threads,svr_px,14.393,166.907,303.371,5.991,320.766,,1.577,89,0.435,3.852
+2,yolo26n-seg,PyTorch GPU,svr_px,6.234,44.117,67.207,22.667,1462.301,69.694,1.359,89,0.000,0.000
+2,yolo26n-seg,ONNX Runtime CPU 1 thread,svr_px,10.515,195.537,227.225,5.114,288.746,,1.359,89,0.003,0.017
+2,yolo26n-seg,ONNX Runtime CPU 4 threads,svr_px,10.515,74.353,103.714,13.449,287.914,,1.359,89,0.003,0.017
+2,yolo26n-seg,OpenVINO CPU 4 threads,svr_px,10.515,63.122,201.196,15.842,274.707,,1.359,89,0.003,0.017
+2,yolo26n-seg,ONNX Runtime INT8 CPU 1 thread,svr_px,4.299,195.373,280.533,5.118,256.203,,1.697,89,0.563,15.426
+2,yolo26n-seg,ONNX Runtime INT8 CPU 4 threads,svr_px,4.299,89.946,177.935,11.118,257.371,,1.696,89,0.565,15.426
+2,yolo26s-seg,PyTorch GPU,svr_px,22.256,51.660,260.822,19.358,1524.977,125.246,1.357,89,0.000,0.000
+2,yolo26s-seg,ONNX Runtime CPU 1 thread,svr_px,39.799,591.627,611.840,1.690,392.285,,1.358,89,0.002,0.036
+2,yolo26s-seg,ONNX Runtime CPU 4 threads,svr_px,39.799,163.111,200.220,6.131,394.176,,1.358,89,0.002,0.036
+2,yolo26s-seg,OpenVINO CPU 4 threads,svr_px,39.799,114.872,178.533,8.705,340.617,,1.358,89,0.002,0.036
+2,yolo26s-seg,ONNX Runtime INT8 CPU 1 thread,svr_px,14.393,503.314,515.128,1.987,320.176,,1.576,89,0.436,3.852
+2,yolo26s-seg,ONNX Runtime INT8 CPU 4 threads,svr_px,14.393,153.653,200.801,6.508,320.145,,1.577,89,0.435,3.852
